@@ -22,6 +22,6 @@ This repository holds only the Android app file, so the download link keeps work
 
 ## Honest status
 
-Android only. Payments run in Novac's test mode. The Bluetooth check-in has not yet been field-tested in a real lecture hall between two phones. The app is a pilot build.
+Android only. Payments run in Novac's test mode. The app is a pilot build, and Bluetooth range in a full lecture hall is not measured.
 
 Each release replaces the file named `attendanz.apk` on the [latest release](https://github.com/opeotoabasi/attendanz-app/releases/latest).
